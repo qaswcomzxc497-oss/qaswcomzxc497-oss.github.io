@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://qaswcomzxc497-oss.github.io/deals/sitemap.xml
